@@ -1,0 +1,67 @@
+﻿{
+  "nome": "Doctor X",
+  "avaliacao": 4.3,
+  "total_avaliacoes": 2450,
+  "faixa_preco": "R$ 20–100",
+  "categoria": "Restaurante fast-food",
+  "descricao": "Diversas opções de sanduíches, além de pizzas e petiscos, em lanchonete rústica com plantas e espaço kids.",
+  "servicos": ["Refeição no local", "Para viagem", "Entrega sem contato"],
+  "endereco": "Av. Getúlio Vargas, 577 - Centro, Timbó - SC, 89120-000",
+  "whatsapp": "47933875939",
+  "telefone": "(47) 3399-0099",
+  "instagram": "https://www.instagram.com/doctorxtimbo/",
+  "facebook": "https://facebook.com/doctorxtimbo",
+  "horarios": {
+    "segunda": "17:00–01:30",
+    "terca": "17:00–01:30",
+    "quarta": "17:00–01:30",
+    "quinta": "17:00–01:30",
+    "sexta": "17:00–05:00",
+    "sabado": "16:00–06:00",
+    "domingo": "16:00–01:30"
+  },
+  "cardapio": {
+    "Lanches (X)": [
+      { "nome": "X Agridoce de Frango", "preco": "R$ 38,00", "descricao": "Pão, Cubos de Frango, Cubos de Abacaxi, Queijo, Presunto, Alface e Tomate" },
+      { "nome": "X Agridoce de Mignon", "preco": "R$ 43,00", "descricao": "Pão, Mignon, Cubos de Abacaxi, Queijo, Presunto, Alface e Tomate" },
+      { "nome": "X Alcatra", "preco": "R$ 40,00", "descricao": "Pão, Alcatra, Queijo, Presunto, Alface e Tomate" },
+      { "nome": "X Bacon", "preco": "R$ 37,00", "descricao": "Pão, Hambúrguer, Bacon, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Barbecue", "preco": "R$ 41,00", "descricao": "Pão, Mignon, Molho Barbecue, Cheddar, Catupiry, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Big Bacon", "preco": "R$ 42,00", "descricao": "Pão, Hambúrguer, Bacon, Molho Barbecue, Presunto, Queijo, Alface e Tomate" },
+      { "nome": "X Big Calabresa", "preco": "R$ 39,00", "descricao": "Pão, Hambúrguer, Calabresa, Molho de Mel e Mostarda, Presunto, Queijo, Alface e Tomate" },
+      { "nome": "X Burguer", "preco": "R$ 30,00", "descricao": "Pão, Hambúrguer, 2 Fatias de Presunto e 4 Fatias de Queijo" },
+      { "nome": "X Calabresa", "preco": "R$ 36,00", "descricao": "Pão, Hambúrguer, Calabresa, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Canibal", "preco": "R$ 57,00", "descricao": "(Aberto no prato) Pão, Hambúrguer, Alcatra, Calabresa, Bacon, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Catupiry", "preco": "R$ 37,00", "descricao": "Pão, Hambúrguer, Catupiry, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Egg", "preco": "R$ 37,00", "descricao": "Pão, Hambúrguer, Ovo, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Frango", "preco": "R$ 36,00", "descricao": "Pão, Frango, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Mignon", "preco": "R$ 40,00", "descricao": "Pão, Mignon, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" },
+      { "nome": "X Misto Quente", "preco": "R$ 25,00", "descricao": "Pão, 2 Fatias de Presunto e 4 Fatias de Queijo" },
+      { "nome": "X Salada", "preco": "R$ 33,00", "descricao": "Pão, Hambúrguer, Presunto, Queijo, Alface, Tomate, Pepino e Vinagrete" }
+    ],
+    "Pizzas Salgadas": [
+      { "nome": "Calabresa Especial", "preco": null, "descricao": "Mussarela, Orégano, Calabresa e Cebola" },
+      { "nome": "Frango com Catupiry", "preco": null, "descricao": "Mussarela, Orégano e Catupiry" },
+      { "nome": "Marguerita", "preco": null, "descricao": "Mussarela, Orégano, Tomate e Manjericão" },
+      { "nome": "Portuguesa", "preco": null, "descricao": "Mussarela, Orégano, Presunto, Ovo e Cebola" },
+      { "nome": "Quatro Queijos", "preco": null, "descricao": "Mussarela, Orégano, Parmesão, Provolone e Catupiry" }
+    ],
+    "Pizzas Doces": [
+      { "nome": "Banana com Chocolate", "preco": null, "descricao": "Mussarela, Banana, Chocolate Preto ou Branco e Leite Condensado" },
+      { "nome": "Chocolate Preto", "preco": null, "descricao": "Mussarela, Chocolate Preto e Leite Condensado" }
+    ],
+    "Pratos": [
+      { "nome": "Prato Feito", "preco": "R$ 45,00", "descricao": "200g de alcatra ou de frango, ovo frito, feijão, arroz, purê ou fritas, alface, tomate, pepino, farofa e vinagrete." }
+    ],
+    "Bebidas": {
+      "Sucos": [
+        { "nome": "Água Mineral", "preco": "R$ 5,00" },
+        { "nome": "Refrigerante Lata", "preco": "R$ 6,00" }
+      ],
+      "Cervejas": [
+        { "nome": "Spaten 600ml", "preco": "R$ 18,00" },
+        { "nome": "Heineken 600ml", "preco": "R$ 18,00" }
+      ]
+    }
+  }
+}
